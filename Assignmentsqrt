@@ -1,0 +1,6 @@
+import math
+num = 16
+result = math.sqrt(num)
+
+print("Square root of", num, "is", math.sqrt(num))
+
